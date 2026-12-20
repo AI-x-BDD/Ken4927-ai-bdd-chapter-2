@@ -24,7 +24,7 @@
 本 repo 用於繳交 `自己做出 Skill Engineering，再用它優化道館一的三支 Skills`：
 
 1. 我依《AI x BDD》課程平台道館頁列出的題目與完成條件，完成該館要求的 skills。
-2. 我錄製了一支 3 分鐘內的 demo 影片，呈現 skill 的實際執行過程。
+2. ~~我錄製了一支 1 分鐘內的 demo 影片，呈現 skill 的實際執行過程。~~
 3. 我在《AI x BDD》課程平台的道館頁貼上本 repo 連結與影片連結，完成繳交。
 
 ## Skills 與設計想法
