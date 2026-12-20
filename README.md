@@ -1,12 +1,15 @@
-# <repo 名稱>
+# Ken4927-ai-bdd-chapter-2
 
-> 用這份 README 當範例，改成你自己的版本。repo 名稱請當成自己的作品集來命名。各節都可以改寫或刪除，只有文末的官方區塊要保留。
+自己做出 Skill Engineering，再用它優化道館一的三支 Skills
 
 ## 關於這個 repo
 
-我在這個 repo 整理了 <主題> 相關的 skills，用來解決 <開發過程中遇到的問題>。
+我在這個 repo 整理了
+- 依第二章 workshop「由下而上」的建造流程，實作 SOP、Rule、Template、Script 的 Form 與 Derive 共七支 skill primitives
+- 組合成能「創建」與「優化」Skill 的 /skill-engineering orchestrator
+相關的 skills，
 
-<!-- 範例：我在這個 repo 整理了從撰寫規格到 TDD 實作的 skills，做法來自水球軟體學院《AI x BDD》課程，讓 AI 產出的程式碼能逐條對應回規格。 -->
+最後用它把道館一的三支 Skills 逐一模組化並優化
 
 ## 結構說明
 
@@ -16,13 +19,9 @@
 | `.agents/skills/` | Codex／.agents 格式的 skills |
 | `VERSION` | template 版本 |
 
-> 以上路徑是《AI x BDD》課程平台抓取與展示 skills 的固定位置，請勿更名、搬移或刪除。
-
 ## 道館作業
 
-<!-- 若本 repo 不是道館作業，可刪除本節。 -->
-
-本 repo 用於繳交 <道館名稱>：
+本 repo 用於繳交 `自己做出 Skill Engineering，再用它優化道館一的三支 Skills`：
 
 1. 我依《AI x BDD》課程平台道館頁列出的題目與完成條件，完成該館要求的 skills。
 2. 我錄製了一支 3 分鐘內的 demo 影片，呈現 skill 的實際執行過程。
@@ -31,8 +30,6 @@
 ## Skills 與設計想法
 
 以下說明這個 repo 收錄的 skills，以及我設計時的考量。
-
-<!-- 以下為範例，請替換成你自己的 skill；每個 skill 一則，維持用途／使用時機／設計想法／驗證狀態四項。 -->
 
 ### `gherkin-rule-check`
 
