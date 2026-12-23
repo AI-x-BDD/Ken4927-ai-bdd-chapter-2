@@ -52,6 +52,20 @@
 - **設計想法**：承接 Form 系列的拆檔思維，但把工作焦點放在「哪一個 Step 執行時要多把關什麼」。先對齊指定 Step 與現有載入關係，再把規則內容交給 `skill-form-rule` 寫入，載入時機交給 `skill-form-sop` 改寫 SOP，最後用執行時把關檢查避免規則外洩到其他 Step。讓 SOP 維持短步驟，規則隨執行逐步載入。
 - **驗證狀態**：已驗證。已在本 repo 用來為既有 Skill 的指定 Step 衍伸 Rule 並調整載入時機。
 
+### `skill-form-template`
+
+- **用途**：撰寫或改寫 Skill 在 `templates/` 底下的樣板。每一份樣板由骨架與範例兩個檔組成；先判斷要維持、新增還是改寫，再依命名規範與格式規範寫入；寫完檢查到合格。若改寫讓 SOP 提到的路徑失效，就把 SOP 改寫交給 `skill-form-sop`。
+- **使用時機**：要撰寫或改寫 Skill，且內容涉及 `templates/` 底下樣板時。
+- **設計想法**：當某個 Step 要約束的是生成檔案的格式，就用 Template，骨架全文就是可複製的樣板，Place Holder 寫成 `{{欄位名}}`。骨架命名為 `<template-name>.<ext>`，範例命名為 `<template-name>.example.<ext>`，讓執行該步的 AI 複製骨架、對照範例、再改寫欄位。樣板不寫進 SOP。
+- **驗證狀態**：已驗證。
+
+### `skill-derive-template`
+
+- **用途**：在已有 SOP 的 Skill 上，針對使用者指定的一個 Step，若該步要約束的是生成檔案的格式，就展開該步要套用的樣板；寫入骨架與範例後，把該 Step 改成執行時才同時載入這兩份檔，並檢查沒有提前載入或漏參考。
+- **使用時機**：要針對流程中某一個 Step 按需疊加 Template、執行該步時才載入骨架與範例時。
+- **設計想法**：關係對齊 `skill-derive-rule` 與 `skill-form-rule`。先對齊指定 Step，並判斷該步走 Template 還是條列式規則；樣板內容交給 `skill-form-template` 寫入，載入時機交給 `skill-form-sop` 改寫 SOP。回寫時同時寫出骨架與範例兩條路徑，讓執行該步的 AI 知道兩份檔都要參考。
+- **驗證狀態**：已驗證。
+
 ## 交流
 
 這些 skills 歡迎直接取用，或依你的專案調整。如果有使用上的問題或改進建議，歡迎開 issue 與我討論。
