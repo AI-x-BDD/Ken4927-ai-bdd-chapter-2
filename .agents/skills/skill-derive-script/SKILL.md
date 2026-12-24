@@ -21,7 +21,7 @@ description: 給定好一個已經撰寫好 SOP 的 Skill，使用者想要針�
 
 1. READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `scripts/` 裡這次寫入的 Python 腳本
 2. THINK 依 [rules/回寫腳本路徑規範.md](rules/回寫腳本路徑規範.md) 標出使用者指定的那個 Step 在執行時要委派的腳本路徑
-3. DELEGATE 路徑標出之後，依已載入的回寫腳本路徑規範，把該 Step 的委派改寫交給 [skill-form-sop](../skill-form-sop/SKILL.md)：尚未委派這支腳本就改成執行該步時才委派，已經委派就維持既有委派方式，其他 Phase 與 Step 維持原樣
+3. DELEGATE 路徑標出之後，依已載入的回寫腳本路徑規範，把該 Step 的委派改寫交給 [skill-form-sop](../skill-form-sop/SKILL.md)：尚未委派這支腳本就改成執行該步時才委派，已委派但路徑仍是舊英文檔名就改成這次寫入的中文路徑，已委派且路徑已是這次寫入的中文路徑就維持既有委派方式，其他 Phase 與 Step 維持原樣
 
 ## Phase 4 -- 確認該 Step 只在執行時委派這支腳本
 

@@ -7,7 +7,7 @@ description: 當要撰寫 Skill 時，只要涉及到 templates/ 底下樣板的
 
 ## Phase 1 -- 確認這次要寫的 Template 對象
 
-1. READ 目標 Skill 的 `templates/` 目錄
+1. READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `templates/` 目錄
 2. READ 既有骨架與範例；若尚無樣板，改 READ 使用者給的需求、對話紀錄與既有產出
 3. THINK 依 [rules/Template-切分規範.md](rules/Template-切分規範.md) 判斷要維持、新增，還是改寫樣板
 4. THINK 依已載入的切分規範，用一句話寫下每份樣板要規範什麼格式
@@ -32,5 +32,5 @@ description: 當要撰寫 Skill 時，只要涉及到 templates/ 底下樣板的
 ## Phase 5 -- 若 SOP 提到的路徑失效則交給 skill-form-sop 改寫
 
 1. READ 目標 Skill 兩邊的 `SKILL.md`
-2. THINK 依已載入的切分規範，判斷改寫是否使 SOP 提到的 Template 路徑失效
+2. THINK 依已載入的切分規範與命名規範，判斷改寫或改名是否使 SOP 提到的 Template 路徑失效
 3. DELEGATE 若路徑失效，把 SOP 改寫交給 [skill-form-sop](../skill-form-sop/SKILL.md)

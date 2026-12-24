@@ -21,7 +21,7 @@ description: 給定好一個已經撰寫好 SOP 的 Skill，使用者想要針�
 
 1. READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `templates/` 裡這次寫入的骨架與範例
 2. THINK 依 [rules/回寫雙檔路徑規範.md](rules/回寫雙檔路徑規範.md) 標出使用者指定的那個 Step 在執行時要參考的骨架路徑與範例路徑
-3. DELEGATE 兩條路徑標出之後，依已載入的回寫雙檔路徑規範，把該 Step 的載入改寫交給 [skill-form-sop](../skill-form-sop/SKILL.md)：尚未載入這兩份檔就改成執行該步時才載入，已經載入就維持既有載入方式，其他 Phase 與 Step 維持原樣
+3. DELEGATE 兩條路徑標出之後，依已載入的回寫雙檔路徑規範，把該 Step 的載入改寫交給 [skill-form-sop](../skill-form-sop/SKILL.md)：尚未載入這兩份檔就改成執行該步時才載入，已載入但路徑仍是舊英文檔名就改成這次寫入的中文路徑，已載入且路徑已是這次寫入的中文路徑就維持既有載入方式，其他 Phase 與 Step 維持原樣
 
 ## Phase 4 -- 確認該 Step 只在執行時參考這兩份樣板
 

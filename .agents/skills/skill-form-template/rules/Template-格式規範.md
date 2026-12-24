@@ -8,7 +8,7 @@
 - 骨架檔從 `classDiagram` 開始，全文都是要複製的樣板。
 
 ````markdown
-templates/class-diagram.mmd
+templates/類別圖.mmd
 
 classDiagram
     class {{className}} {
@@ -21,7 +21,7 @@ classDiagram
 - 同一份骨架檔前面多了使用說明，全文不再只是樣板。
 
 ````markdown
-templates/class-diagram.mmd
+templates/類別圖.mmd
 
 複製本檔後，把 Place Holder 改成實際類別名稱。
 
@@ -41,7 +41,7 @@ classDiagram
 - 骨架已給出 `classDiagram` 結構，執行該步時複製後改寫 `{{className}}` 與 `{{member}}`。
 
 ````markdown
-templates/class-diagram.mmd
+templates/類別圖.mmd
 
 classDiagram
     class {{className}} {
@@ -54,7 +54,7 @@ classDiagram
 - 同一份骨架改成條列規則，沒有可複製的樣板全文。
 
 ````markdown
-templates/class-diagram.mmd
+templates/類別圖.mmd
 
 - 必須：使用 classDiagram。
 - 必須：每個類別有名稱與成員。
@@ -72,14 +72,14 @@ templates/class-diagram.mmd
 - 範例把 `{{className}}` 填成 `Order`，把 `{{member}}` 填成 `+submit()`。
 
 ````markdown
-templates/class-diagram.mmd
+templates/類別圖.mmd
 
 classDiagram
     class {{className}} {
         {{member}}
     }
 
-templates/class-diagram.example.mmd
+templates/類別圖.example.mmd
 
 classDiagram
     class Order {
@@ -92,14 +92,14 @@ classDiagram
 - 同一對樣板的範例仍留著 `{{className}}`，沒有展示填完後的完整檔案。
 
 ````markdown
-templates/class-diagram.mmd
+templates/類別圖.mmd
 
 classDiagram
     class {{className}} {
         {{member}}
     }
 
-templates/class-diagram.example.mmd
+templates/類別圖.example.mmd
 
 classDiagram
     class {{className}} {
@@ -117,7 +117,7 @@ classDiagram
 - 範例檔從 `classDiagram` 開始，全文都是填完後的類別圖。
 
 ````markdown
-templates/class-diagram.example.mmd
+templates/類別圖.example.mmd
 
 classDiagram
     class Order {
@@ -130,7 +130,7 @@ classDiagram
 - 同一份範例檔前面多了對照說明，全文不再只是填完的產出。
 
 ````markdown
-templates/class-diagram.example.mmd
+templates/類別圖.example.mmd
 
 下面是把骨架填完後的例子。
 
