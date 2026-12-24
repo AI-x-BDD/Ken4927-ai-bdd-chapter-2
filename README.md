@@ -66,6 +66,20 @@
 - **設計想法**：關係對齊 `skill-derive-rule` 與 `skill-form-rule`。先對齊指定 Step，並判斷該步走 Template 還是條列式規則；樣板內容交給 `skill-form-template` 寫入，載入時機交給 `skill-form-sop` 改寫 SOP。回寫時同時寫出骨架與範例兩條路徑，讓執行該步的 AI 知道兩份檔都要參考。
 - **驗證狀態**：已驗證。
 
+### `skill-form-script`
+
+- **用途**：撰寫或改寫 Skill 在 `scripts/` 底下的 Python 腳本。先判斷要維持、新增還是改寫，再依切分、命名、依賴、介面與執行規範寫入兩邊目錄；寫完檢查到合格。若改寫讓 SOP 提到的路徑失效，就把 SOP 改寫交給 `skill-form-sop`。
+- **使用時機**：要撰寫或改寫 Skill，且內容涉及 `scripts/` 底下 Python 腳本時。
+- **設計想法**：當某個 Step 要把可重複、可自動化的工作交給腳本，就用 Script；腳本帶 PEP 723 依賴、清楚的 CLI 介面與錯誤處理，SOP 裡只保留委派語句，實作細節與規範拆到 `rules/` 與腳本本體。寫完必須再對照規範檢查，避免只寫入就宣告完成。
+- **驗證狀態**：已驗證。
+
+### `skill-derive-script`
+
+- **用途**：在已有 SOP 的 Skill 上，針對使用者指定的一個 Step，若該步要把職責委派給可自動化執行的 Python 腳本，就展開並寫入腳本；再把該 Step 改成執行時才委派這支腳本，並檢查沒有提前委派或漏委派。
+- **使用時機**：要針對流程中某一個 Step 按需疊加 Script、執行該步時才把職責交給 Python 腳本時。
+- **設計想法**：關係對齊 `skill-derive-rule`／`skill-derive-template` 與對應的 Form skill。先對齊指定 Step，並判斷該步走 Script、條列式規則還是樣板；腳本內容交給 `skill-form-script` 寫入，委派時機交給 `skill-form-sop` 改寫 SOP，最後用執行時委派檢查避免腳本外洩到其他 Step。
+- **驗證狀態**：已驗證。
+
 ## 交流
 
 這些 skills 歡迎直接取用，或依你的專案調整。如果有使用上的問題或改進建議，歡迎開 issue 與我討論。
