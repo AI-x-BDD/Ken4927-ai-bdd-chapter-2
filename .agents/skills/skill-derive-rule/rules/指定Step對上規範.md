@@ -25,7 +25,7 @@ description: 給定好一個已經撰寫好 SOP 的 Skill，使用者想要針�
 
 ## Phase 1 -- 確認要展開規則的步驟
 
-1. READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 標出使用者指定的那一個 Step
 
 ## 標出結果
@@ -57,7 +57,7 @@ description: 給定好一個已經撰寫好 SOP 的 Skill，使用者想要針�
 
 ## Phase 1 -- 確認要展開規則的步驟
 
-1. READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 標出使用者指定的那一個 Step
 
 ## 標出結果
@@ -67,7 +67,7 @@ description: 給定好一個已經撰寫好 SOP 的 Skill，使用者想要針�
 - 原文：THINK 標出使用者指定的那一個 Step
 - Phase：Phase 1 -- 確認要展開規則的步驟
 - 編號：1
-- 原文：READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`
+- 原文：READ 目標 Skill 的 `SKILL.md`
 ```
 
 # Rule 2 - 沒有 SOP 時先向使用者確認
@@ -158,7 +158,7 @@ description: 給定好一個已經撰寫好 SOP 的 Skill，使用者想要針�
 
 ## Phase 1 -- 確認要展開規則的步驟
 
-1. READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 標出使用者指定的那一個 Step
 
 ## 標出結果
@@ -188,7 +188,7 @@ description: 給定好一個已經撰寫好 SOP 的 Skill，使用者想要針�
 
 ## Phase 1 -- 確認要展開規則的步驟
 
-1. READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 標出使用者指定的那一個 Step
 
 ## 標出結果
@@ -225,7 +225,7 @@ description: 給定好一個已經撰寫好 SOP 的 Skill，使用者想要針�
 
 ## Phase 1 -- 確認要展開規則的步驟
 
-1. READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 標出使用者指定的那一個 Step
 3. THINK 標出該 Step 目前載入了哪些 Rule File
 
@@ -263,7 +263,7 @@ description: 給定好一個已經撰寫好 SOP 的 Skill，使用者想要針�
 
 ## Phase 1 -- 確認要展開規則的步驟
 
-1. READ 目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 標出使用者指定的那一個 Step
 3. THINK 標出該 Step 目前載入了哪些 Rule File
 

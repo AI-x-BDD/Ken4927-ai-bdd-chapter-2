@@ -138,25 +138,16 @@ print("ok")
 # Rule 5 - 改寫既有腳本時改成中文檔名
 
 - 必須：改寫既有入口腳本或 helper 模組時，若舊檔名不是中文 `<動詞>_<名詞>.py`，改成符合本規範的中文檔名。
-- 必須：`.agents/skills/` 與 `.claude/skills/` 兩邊都改成同一個中文檔名。
-- 必須：改名後刪除兩邊的舊檔。
-- 不可：改寫後仍沿用英文檔名，或只改其中一邊。
+- 必須：改名發生在目標 Skill 的 `scripts/`。
+- 必須：改名後刪除目標 Skill 的 `scripts/` 裡的舊檔。
+- 不可：改寫後仍沿用英文檔名。
 
 ## Good Example
 
-- 既有 `scripts/check_commit.py` 改寫後，兩邊都改成 `scripts/檢查_提交說明.py`，舊檔已刪除。
+- 既有 `scripts/check_commit.py` 改寫後，改成 `scripts/檢查_提交說明.py`，舊檔已刪除。
 
 ````markdown
-.agents/skills/check-commit-message/scripts/檢查_提交說明.py
-
-# /// script
-# requires-python = ">=3.11"
-# dependencies = []
-# ///
-
-print("ok")
-
-.claude/skills/check-commit-message/scripts/檢查_提交說明.py
+scripts/檢查_提交說明.py
 
 # /// script
 # requires-python = ">=3.11"
@@ -168,19 +159,10 @@ print("ok")
 
 ## Bad Example
 
-- 同一組改寫後，內容已更新，兩邊檔名仍是 `scripts/check_commit.py`。
+- 同一組改寫後，內容已更新，檔名仍是 `scripts/check_commit.py`。
 
 ````markdown
-.agents/skills/check-commit-message/scripts/check_commit.py
-
-# /// script
-# requires-python = ">=3.11"
-# dependencies = []
-# ///
-
-print("ok")
-
-.claude/skills/check-commit-message/scripts/check_commit.py
+scripts/check_commit.py
 
 # /// script
 # requires-python = ">=3.11"

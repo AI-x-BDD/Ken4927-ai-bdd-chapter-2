@@ -107,25 +107,17 @@ classDiagram
     }
 ````
 
-# Rule 4 - 樣板寫入目標 Skill 兩邊的 templates
+# Rule 4 - 樣板寫入目標 Skill 的 templates
 
-- 必須：骨架與範例寫入目標 Skill 在 `.agents/skills/<skill-name>/templates/` 與 `.claude/skills/<skill-name>/templates/`。
-- 必須：兩邊的骨架內容一致，兩邊的範例內容一致。
-- 不可：只寫入其中一邊，或兩邊內容不一致。
+- 必須：骨架與範例寫入目標 Skill 的 `templates/`。
+- 不可：把骨架或範例寫入目標 Skill 的 `templates/` 以外的位置。
 
 ## Good Example
 
-- `.agents/skills/plan-with-class-diagram/templates/` 與 `.claude/skills/plan-with-class-diagram/templates/` 都有同一對類別圖樣板。
+- 類別圖樣板寫入目標 Skill 的 `templates/`。
 
 ````markdown
-.agents/skills/plan-with-class-diagram/templates/類別圖.mmd
-
-classDiagram
-    class {{className}} {
-        {{member}}
-    }
-
-.claude/skills/plan-with-class-diagram/templates/類別圖.mmd
+templates/類別圖.mmd
 
 classDiagram
     class {{className}} {
@@ -135,10 +127,10 @@ classDiagram
 
 ## Bad Example
 
-- 同一對樣板只寫入 `.claude/skills/plan-with-class-diagram/templates/`，`.agents/skills/` 這邊沒有。
+- 同一對樣板寫入 `references/`，沒有寫入目標 Skill 的 `templates/`。
 
 ````markdown
-.claude/skills/plan-with-class-diagram/templates/類別圖.mmd
+references/類別圖.mmd
 
 classDiagram
     class {{className}} {
@@ -181,37 +173,23 @@ classDiagram
 # Rule 6 - 改寫既有樣板時改成中文檔名
 
 - 必須：改寫既有骨架或範例時，若舊檔名的 `<template-name>` 不是中文，改成符合本規範的中文檔名。
-- 必須：`.agents/skills/` 與 `.claude/skills/` 兩邊都改成同一個中文檔名。
-- 必須：改名後刪除兩邊的舊檔。
-- 不可：改寫後仍沿用英文檔名，或只改其中一邊。
+- 必須：改名發生在目標 Skill 的 `templates/`。
+- 必須：改名後刪除目標 Skill 的 `templates/` 裡的舊檔。
+- 不可：改寫後仍沿用英文檔名。
 
 ## Good Example
 
-- 既有 `templates/class-diagram.mmd` 與 `templates/class-diagram.example.mmd` 改寫後，兩邊都改成 `templates/類別圖.mmd` 與 `templates/類別圖.example.mmd`，舊檔已刪除。
+- 既有 `templates/class-diagram.mmd` 與 `templates/class-diagram.example.mmd` 改寫後，改成 `templates/類別圖.mmd` 與 `templates/類別圖.example.mmd`，舊檔已刪除。
 
 ````markdown
-.agents/skills/plan-with-class-diagram/templates/類別圖.mmd
+templates/類別圖.mmd
 
 classDiagram
     class {{className}} {
         {{member}}
     }
 
-.agents/skills/plan-with-class-diagram/templates/類別圖.example.mmd
-
-classDiagram
-    class Order {
-        +submit()
-    }
-
-.claude/skills/plan-with-class-diagram/templates/類別圖.mmd
-
-classDiagram
-    class {{className}} {
-        {{member}}
-    }
-
-.claude/skills/plan-with-class-diagram/templates/類別圖.example.mmd
+templates/類別圖.example.mmd
 
 classDiagram
     class Order {
@@ -221,31 +199,17 @@ classDiagram
 
 ## Bad Example
 
-- 同一組改寫後，內容已更新，兩邊檔名仍是 `templates/class-diagram.mmd` 與 `templates/class-diagram.example.mmd`。
+- 同一組改寫後，內容已更新，檔名仍是 `templates/class-diagram.mmd` 與 `templates/class-diagram.example.mmd`。
 
 ````markdown
-.agents/skills/plan-with-class-diagram/templates/class-diagram.mmd
+templates/class-diagram.mmd
 
 classDiagram
     class {{className}} {
         {{member}}
     }
 
-.agents/skills/plan-with-class-diagram/templates/class-diagram.example.mmd
-
-classDiagram
-    class Order {
-        +submit()
-    }
-
-.claude/skills/plan-with-class-diagram/templates/class-diagram.mmd
-
-classDiagram
-    class {{className}} {
-        {{member}}
-    }
-
-.claude/skills/plan-with-class-diagram/templates/class-diagram.example.mmd
+templates/class-diagram.example.mmd
 
 classDiagram
     class Order {

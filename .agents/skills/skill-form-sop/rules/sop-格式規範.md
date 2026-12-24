@@ -321,9 +321,9 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
-3. WRITE 依已載入的格式規範，把不合格處改回兩份 SOP，保持一致
+3. WRITE 依已載入的格式規範，把不合格處改回 SOP
 4. READ 剛改回的 `# SOP`
 5. THINK 若仍不合格，回到本 Phase 第 2 步
 ```
@@ -342,9 +342,9 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-- READ 剛寫入的兩份 `# SOP`
+- READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
-3. WRITE 依已載入的格式規範，把不合格處改回兩份 SOP，保持一致
+3. WRITE 依已載入的格式規範，把不合格處改回 SOP
 4. READ 剛改回的 `# SOP`
 5. THINK 若仍不合格，回到本 Phase 第 2 步
 ```
@@ -375,9 +375,9 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
-3. WRITE 依已載入的格式規範，把不合格處改回兩份 SOP，保持一致
+3. WRITE 依已載入的格式規範，把不合格處改回 SOP
 4. READ 剛改回的 `# SOP`
 5. THINK 若仍不合格，回到本 Phase 第 2 步
 ```
@@ -396,9 +396,9 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. Read 剛寫入的兩份 `# SOP`
+1. Read 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
-3. WRITE 依已載入的格式規範，把不合格處改回兩份 SOP，保持一致
+3. WRITE 依已載入的格式規範，把不合格處改回 SOP
 4. READ 剛改回的 `# SOP`
 5. THINK 若仍不合格，回到本 Phase 第 2 步
 ```
@@ -464,9 +464,9 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
-3. WRITE 依已載入的格式規範，把不合格處改回兩份 SOP，保持一致
+3. WRITE 依已載入的格式規範，把不合格處改回 SOP
 ```
 
 ## Bad Example
@@ -483,9 +483,9 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 做好檢查
-3. WRITE 依已載入的格式規範，把不合格處改回兩份 SOP，保持一致
+3. WRITE 依已載入的格式規範，把不合格處改回 SOP
 ```
 
 # Rule 11 - SOP 只描述流程動作
@@ -512,7 +512,7 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 ```
 
 ## Bad Example
@@ -534,5 +534,5 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 ```

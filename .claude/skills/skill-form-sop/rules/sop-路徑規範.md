@@ -29,7 +29,7 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 ```
 
 ## Bad Example
@@ -57,7 +57,7 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 2. THINK 寫入完成後進入下一 Phase
 ```
 
@@ -80,13 +80,13 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
-3. WRITE 依已載入的格式規範，把不合格處改回兩份 SOP，保持一致
+3. WRITE 依已載入的格式規範，把不合格處改回 SOP
 ```
 
 ## Bad Example
@@ -103,14 +103,14 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 2. THINK 寫入完成後進入 Phase 4；未完成 Phase 4 不得宣告完成
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
-3. WRITE 依已載入的格式規範，把不合格處改回兩份 SOP，保持一致
+3. WRITE 依已載入的格式規範，把不合格處改回 SOP
 ```
 
 # Rule 3 - 不可預先把會載入的檔講一輪
@@ -180,11 +180,11 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
 ```
 
@@ -209,11 +209,11 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 ## Phase 3 -- 寫入 SOP
 
 1. READ 本 skill 目錄下的 [rules/sop-格式規範.md](rules/sop-格式規範.md)
-2. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+2. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
 ```
 
@@ -241,11 +241,11 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
 ```
 
@@ -268,11 +268,11 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照 [rules/sop-路徑規範.md](rules/sop-路徑規範.md) 與 [rules/sop-格式規範.md](rules/sop-格式規範.md)，找出不合格處
 ```
 
@@ -304,11 +304,11 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
 ```
 
@@ -337,11 +337,11 @@ description: 當要撰寫 Skill 時，只要涉及到流程 (SOP) 的撰寫，�
 
 ## Phase 3 -- 寫入 SOP
 
-1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 在 `.agents/skills/` 與 `.claude/skills/` 的 `SKILL.md`，兩邊內容一致
+1. WRITE 依 [rules/sop-格式規範.md](rules/sop-格式規範.md) 把 `# SOP` 寫入目標 Skill 的 `SKILL.md`
 
 ## Phase 4 -- 檢查剛寫好的 SOP
 
-1. READ 剛寫入的兩份 `# SOP`
+1. READ 剛寫入的 `# SOP`
 2. THINK 對照已載入的路徑規範與格式規範，找出不合格處
 ```
 
@@ -364,7 +364,7 @@ description: 當要撰寫 Skill 時，只要涉及到 rules/ 底下 RuleFile 的
 
 ## Phase 5 -- 若 SOP 提到的路徑失效則交給 skill-form-sop 改寫
 
-1. READ 目標 Skill 兩邊的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 依已載入的切分規範，判斷拆分或合併是否使 SOP 提到的 RuleFile 路徑失效
 3. DELEGATE 若路徑失效，把 SOP 改寫交給 [skill-form-sop](../skill-form-sop/SKILL.md)
 ```
@@ -383,7 +383,7 @@ description: 當要撰寫 Skill 時，只要涉及到 rules/ 底下 RuleFile 的
 
 ## Phase 5 -- 若 SOP 提到的路徑失效則交給 skill-form-sop 改寫
 
-1. READ 目標 Skill 兩邊的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 依已載入的切分規範，判斷拆分或合併是否使 SOP 提到的 RuleFile 路徑失效
 3. DELEGATE 若路徑失效，把 SOP 改寫交給 skill-form-sop
 ```
@@ -407,7 +407,7 @@ description: 當要撰寫 Skill 時，只要涉及到 rules/ 底下 RuleFile 的
 
 ## Phase 5 -- 若 SOP 提到的路徑失效則交給 skill-form-sop 改寫
 
-1. READ 目標 Skill 兩邊的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 依已載入的切分規範，判斷拆分或合併是否使 SOP 提到的 RuleFile 路徑失效
 3. DELEGATE 若路徑失效，把 SOP 改寫交給 [skill-form-sop](../skill-form-sop/SKILL.md)
 ```
@@ -426,7 +426,7 @@ description: 當要撰寫 Skill 時，只要涉及到 rules/ 底下 RuleFile 的
 
 ## Phase 5 -- 若 SOP 提到的路徑失效則交給 skill-form-sop 改寫
 
-1. READ 目標 Skill 兩邊的 `SKILL.md`
+1. READ 目標 Skill 的 `SKILL.md`
 2. THINK 依已載入的切分規範，判斷拆分或合併是否使 SOP 提到的 RuleFile 路徑失效
 3. DELEGATE 把 SOP 改寫交給 [skill-form-sop](../skill-form-sop/SKILL.md)
 ```

@@ -77,7 +77,7 @@ print("ok")
 - 可以：入口腳本把共用函式放到同目錄的 helper 模組。
 - 必須：SOP 的 `DELEGATE` 只指向入口腳本。
 - 不可：SOP 把 helper 模組當成要執行的腳本。
-- 必須：helper 模組與入口腳本一起寫入兩邊 `scripts/`，內容一致。
+- 必須：helper 模組與入口腳本一起寫入目標 Skill 的 `scripts/`。
 
 ## Good Example
 
